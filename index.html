@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Drapeaux du monde</title>
+<meta name="description" content="Quiz et fiches sur les 197 drapeaux du monde, en français.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f5f7">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#000000">
+<link rel="icon" href="drapeaux/fr.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="verre" id="nav" aria-label="Navigation principale">
+  <a href="#quiz">Quiz</a>
+  <a href="#drapeaux">Drapeaux</a>
+</nav>
+<main id="vue" tabindex="-1"></main>
+<dialog class="verre" id="fiche" aria-labelledby="fiche-nom"></dialog>
+<dialog class="verre" id="pause" aria-labelledby="pause-titre">
+  <h2 id="pause-titre">Mettre le quiz en pause ?</h2>
+  <p>Ta progression est gardée : tu pourras le reprendre depuis la page Quiz.</p>
+  <div class="pile">
+    <button class="plein" data-action="continuer">Continuer</button>
+    <button data-action="terminer">Terminer et voir mon score</button>
+    <button data-action="quitter">Quitter</button>
+  </div>
+</dialog>
+<script src="data/pays.js"></script>
+<script src="data/fiches.js"></script>
+<script src="reponse.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
