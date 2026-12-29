@@ -2,7 +2,7 @@
 // Les drapeaux viennent du cache ; le reste du réseau d'abord, pour recevoir les mises à jour.
 importScripts("data/pays.js");
 const CACHE = "drapeaux-1";  // à augmenter si un fichier de drapeaux/ change
-const PAGE = ["./", "style.css", "app.js", "reponse.js", "data/pays.js", "data/fiches.js", "manifest.webmanifest", "icones/icone.svg"];
+const PAGE = ["./", "style.css", "app.js", "reponse.js", "data/pays.js", "data/fiches.js", "manifest.webmanifest", "icones/icone-192.png"];
 
 self.addEventListener("install", (e) => {
   self.skipWaiting();
