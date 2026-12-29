@@ -1,0 +1,778 @@
+{
+ "dz": [
+  "https://en.wikipedia.org/wiki/Flag_of_Algeria",
+  "https://wikimonde.com/article/Drapeau_de_l%27Alg%C3%A9rie"
+ ],
+ "ao": [
+  "https://en.wikipedia.org/wiki/Flag_of_Angola",
+  "https://crwflags.com/fotw/flags/ao.html"
+ ],
+ "bj": [
+  "https://www.gouv.bj/pages/le-drapeau/",
+  "https://en.wikipedia.org/wiki/Flag_of_Benin"
+ ],
+ "bw": [
+  "https://en.wikipedia.org/wiki/Flag_of_Botswana",
+  "https://crwflags.com/fotw/flags/bw.html"
+ ],
+ "bf": [
+  "https://en.wikipedia.org/wiki/Flag_of_Burkina_Faso",
+  "https://crwflags.com/fotw/flags/bf.html"
+ ],
+ "bi": [
+  "https://en.wikipedia.org/wiki/Flag_of_Burundi",
+  "https://crwflags.com/fotw/flags/bi.html"
+ ],
+ "cm": [
+  "https://en.wikipedia.org/wiki/Flag_of_Cameroon",
+  "https://wikimonde.com/article/Drapeau_du_Cameroun"
+ ],
+ "cv": [
+  "https://en.wikipedia.org/wiki/Flag_of_Cape_Verde",
+  "https://crwflags.com/fotw/flags/cv.html"
+ ],
+ "cf": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_Central_African_Republic",
+  "https://crwflags.com/fotw/flags/cf.html"
+ ],
+ "km": [
+  "https://en.wikipedia.org/wiki/Flag_of_Comoros",
+  "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/comoros/flag"
+ ],
+ "cg": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_Republic_of_the_Congo",
+  "https://crwflags.com/fotw/flags/cg.html"
+ ],
+ "cd": [
+  "https://www.presidence.cd/uploads/files/5af308bdec9e1947e26657633ee95550.pdf",
+  "https://crwflags.com/fotw/flags/cd.html"
+ ],
+ "ci": [
+  "https://en.wikipedia.org/wiki/Flag_of_Ivory_Coast",
+  "https://crwflags.com/fotw/flags/ci.html"
+ ],
+ "dj": [
+  "https://en.wikipedia.org/wiki/Flag_of_Djibouti",
+  "https://crwflags.com/fotw/flags/dj.html"
+ ],
+ "eg": [
+  "https://en.wikipedia.org/wiki/Flag_of_Egypt",
+  "https://crwflags.com/fotw/flags/eg.html"
+ ],
+ "er": [
+  "https://en.wikipedia.org/wiki/Flag_of_Eritrea",
+  "https://www.cia.gov/the-world-factbook/countries/eritrea/flag"
+ ],
+ "sz": [
+  "https://en.wikipedia.org/wiki/Flag_of_Eswatini",
+  "https://crwflags.com/fotw/flags/sz.html"
+ ],
+ "et": [
+  "https://en.wikipedia.org/wiki/Flag_of_Ethiopia",
+  "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/ethiopia/flag"
+ ],
+ "ga": [
+  "https://en.wikipedia.org/wiki/Flag_of_Gabon",
+  "https://crwflags.com/fotw/flags/ga.html"
+ ],
+ "gm": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_Gambia",
+  "https://crwflags.com/fotw/flags/gm.html"
+ ],
+ "gh": [
+  "https://en.wikipedia.org/wiki/Flag_of_Ghana",
+  "https://crwflags.com/fotw/flags/gh.html"
+ ],
+ "gn": [
+  "https://en.wikipedia.org/wiki/Flag_of_Guinea",
+  "https://crwflags.com/fotw/flags/gn.html"
+ ],
+ "gw": [
+  "https://en.wikipedia.org/wiki/Flag_of_Guinea-Bissau",
+  "https://crwflags.com/fotw/flags/gw.html"
+ ],
+ "gq": [
+  "https://en.wikipedia.org/wiki/Flag_of_Equatorial_Guinea",
+  "https://crwflags.com/fotw/flags/gq.html"
+ ],
+ "ke": [
+  "https://en.wikipedia.org/wiki/Flag_of_Kenya",
+  "https://www.cia.gov/the-world-factbook/countries/kenya/flag"
+ ],
+ "ls": [
+  "https://en.wikipedia.org/wiki/Flag_of_Lesotho",
+  "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/lesotho/flag"
+ ],
+ "lr": [
+  "https://en.wikipedia.org/wiki/Flag_of_Liberia",
+  "https://www.cia.gov/the-world-factbook/countries/liberia/flag"
+ ],
+ "ly": [
+  "https://en.wikipedia.org/wiki/Flag_of_Libya",
+  "https://www.cia.gov/the-world-factbook/countries/libya/flag"
+ ],
+ "mg": [
+  "https://en.wikipedia.org/wiki/Flag_of_Madagascar",
+  "https://crwflags.com/fotw/flags/mg.html"
+ ],
+ "mw": [
+  "https://en.wikipedia.org/wiki/Flag_of_Malawi",
+  "https://crwflags.com/fotw/flags/mw.html"
+ ],
+ "ml": [
+  "https://en.wikipedia.org/wiki/Flag_of_Mali",
+  "https://crwflags.com/fotw/flags/ml.html"
+ ],
+ "ma": [
+  "https://en.wikipedia.org/wiki/Flag_of_Morocco",
+  "https://ledesk.ma/grandangle/la-fabuleuse-histoire-des-drapeaux-marocains/"
+ ],
+ "mu": [
+  "https://en.wikipedia.org/wiki/Flag_of_Mauritius",
+  "https://www.cia.gov/the-world-factbook/countries/mauritius/flag"
+ ],
+ "mr": [
+  "https://en.wikipedia.org/wiki/Flag_of_Mauritania",
+  "https://medias24.com/2017/11/28/mauritanie-nouveaux-drapeau-et-hymne-pour-la-fete-nationale/"
+ ],
+ "mz": [
+  "https://en.wikipedia.org/wiki/Flag_of_Mozambique",
+  "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/mozambique/flag"
+ ],
+ "na": [
+  "https://crwflags.com/fotw/flags/na.html",
+  "https://namibweb.com/namflag.html"
+ ],
+ "ne": [
+  "https://en.wikipedia.org/wiki/Flag_of_Niger",
+  "https://crwflags.com/fotw/flags/ne.html"
+ ],
+ "ng": [
+  "https://en.wikipedia.org/wiki/Flag_of_Nigeria",
+  "https://www.thisdaylive.com/2023/09/03/taiwo-akinkunmis-flag-flutters-on/"
+ ],
+ "ug": [
+  "https://en.wikipedia.org/wiki/Flag_of_Uganda",
+  "https://www.cia.gov/the-world-factbook/countries/uganda/flag"
+ ],
+ "rw": [
+  "https://en.wikipedia.org/wiki/Flag_of_Rwanda",
+  "https://wikimonde.com/article/Drapeau_du_Rwanda"
+ ],
+ "st": [
+  "https://en.wikipedia.org/wiki/Flag_of_S%C3%A3o_Tom%C3%A9_and_Pr%C3%ADncipe",
+  "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/sao-tome-and-principe/flag"
+ ],
+ "sn": [
+  "https://mjp.univ-perp.fr/constit/sn2007v.htm",
+  "https://lepetitjournal.com/dakar/comprendre-senegal/signification-drapeau-senegalais-337313"
+ ],
+ "sc": [
+  "https://en.wikipedia.org/wiki/Flag_of_Seychelles",
+  "https://www.cia.gov/the-world-factbook/countries/seychelles/flag"
+ ],
+ "sl": [
+  "https://en.wikipedia.org/wiki/Flag_of_Sierra_Leone",
+  "https://crwflags.com/fotw/flags/sl.html"
+ ],
+ "so": [
+  "https://en.wikipedia.org/wiki/Flag_of_Somalia",
+  "https://web.mfa.gov.so/flag-day/"
+ ],
+ "sd": [
+  "https://en.wikipedia.org/wiki/Flag_of_Sudan",
+  "https://crwflags.com/fotw/flags/sd.html"
+ ],
+ "ss": [
+  "https://en.wikipedia.org/wiki/Flag_of_South_Sudan",
+  "https://www.cia.gov/the-world-factbook/countries/south-sudan/flag"
+ ],
+ "za": [
+  "https://www.gov.za/about-sa/national-symbols/national-flag",
+  "https://crwflags.com/fotw/flags/za.html"
+ ],
+ "tz": [
+  "https://en.wikipedia.org/wiki/Flag_of_Tanzania",
+  "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/tanzania/flag"
+ ],
+ "td": [
+  "https://en.wikipedia.org/wiki/Flag_of_Chad",
+  "https://tchadinfos.com/2020/10/26/drapeau-lhistoire-autour-du-tricolore-tchadien/"
+ ],
+ "tg": [
+  "https://en.wikipedia.org/wiki/Flag_of_Togo",
+  "https://crwflags.com/fotw/flags/tg.html"
+ ],
+ "tn": [
+  "https://en.wikipedia.org/wiki/Flag_of_Tunisia",
+  "https://crwflags.com/fotw/flags/tn.html"
+ ],
+ "zm": [
+  "https://en.wikipedia.org/wiki/Flag_of_Zambia",
+  "https://www.cia.gov/the-world-factbook/countries/zambia/flag"
+ ],
+ "zw": [
+  "https://en.wikipedia.org/wiki/Flag_of_Zimbabwe",
+  "https://zim.gov.zw/index.php/my-government/government-ministries/national-symbols/463-national-flag-of-zimbabwe"
+ ],
+ "ag": [
+  "https://en.wikipedia.org/wiki/Flag_of_Antigua_and_Barbuda",
+  "https://crwflags.com/fotw/flags/ag.html"
+ ],
+ "ar": [
+  "https://en.wikipedia.org/wiki/Flag_of_Argentina",
+  "https://csidn.cancilleria.gob.ar/en/node/4560"
+ ],
+ "bs": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_Bahamas",
+  "https://www.cia.gov/the-world-factbook/countries/bahamas-the/flag"
+ ],
+ "bb": [
+  "https://en.wikipedia.org/wiki/Flag_of_Barbados",
+  "https://crwflags.com/fotw/flags/bb.html"
+ ],
+ "bz": [
+  "https://en.wikipedia.org/wiki/Flag_of_Belize",
+  "https://www.cia.gov/the-world-factbook/countries/belize/flag"
+ ],
+ "bo": [
+  "https://en.wikipedia.org/wiki/Flag_of_Bolivia",
+  "https://snl.no/Bolivias_flagg_og_v%C3%A5pen"
+ ],
+ "br": [
+  "https://en.wikipedia.org/wiki/Flag_of_Brazil",
+  "https://www.cia.gov/the-world-factbook/countries/brazil/flag"
+ ],
+ "ca": [
+  "https://www.canada.ca/fr/patrimoine-canadien/services/drapeau-canada-histoire.html",
+  "https://www.thecanadianencyclopedia.ca/fr/article/national-flag-of-canada"
+ ],
+ "cl": [
+  "https://en.wikipedia.org/wiki/Flag_of_Chile",
+  "https://chile.travel/fr/blog/rien-a-voir-avec-le-texas-5-curiosites-sur-le-drapeau-du-chili/"
+ ],
+ "co": [
+  "https://en.wikipedia.org/wiki/Flag_of_Colombia",
+  "https://snl.no/Colombias_flagg_og_v%C3%A5pen"
+ ],
+ "cr": [
+  "https://en.wikipedia.org/wiki/Flag_of_Costa_Rica",
+  "https://crwflags.com/fotw/flags/cr.html"
+ ],
+ "cu": [
+  "https://en.wikipedia.org/wiki/Flag_of_Cuba",
+  "https://www.ecured.cu/Bandera_Cubana"
+ ],
+ "do": [
+  "https://presidencia.gob.do/simbolos-patrios",
+  "https://en.wikipedia.org/wiki/Flag_of_the_Dominican_Republic"
+ ],
+ "dm": [
+  "https://dominica.gov.dm/about-dominica/national-symbols/national-flag",
+  "https://en.wikipedia.org/wiki/Flag_of_Dominica"
+ ],
+ "ec": [
+  "https://en.wikipedia.org/wiki/Flag_of_Ecuador",
+  "https://crwflags.com/FotW/flags/ec.html"
+ ],
+ "us": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_United_States",
+  "https://www.usa.gov/flag"
+ ],
+ "gd": [
+  "https://www.grenadaembassyusa.org/wp-content/uploads/2010/07/Significance-of-Flag-of-Grenada.pdf",
+  "https://en.wikipedia.org/wiki/Flag_of_Grenada"
+ ],
+ "gt": [
+  "https://en.wikipedia.org/wiki/Flag_of_Guatemala",
+  "https://crwflags.com/FotW/flags/gt.html"
+ ],
+ "gy": [
+  "https://en.wikipedia.org/wiki/Flag_of_Guyana",
+  "https://crwflags.com/FotW/flags/gy.html"
+ ],
+ "ht": [
+  "https://en.wikipedia.org/wiki/Flag_of_Haiti"
+ ],
+ "hn": [
+  "https://es.wikipedia.org/wiki/Bandera_de_Honduras",
+  "https://proceso.hn/nuevo-congreso-retorna-a-uso-de-bandera-anterior/"
+ ],
+ "jm": [
+  "https://nlj.gov.jm/?p=29494",
+  "https://jis.gov.jm/information/get-the-facts/the-jamaican-flag/"
+ ],
+ "mx": [
+  "https://en.wikipedia.org/wiki/Flag_of_Mexico",
+  "https://www.tiempo.com.mx/noticia/significado_original_de_la_bandera_de_mexico/"
+ ],
+ "ni": [
+  "https://en.wikipedia.org/wiki/Flag_of_Nicaragua",
+  "https://nicaragua.justia.com/nacionales/leyes/ley-sobre-caracteristicas-y-uso-de-los-simbolos-patrios-aug-27-1971/gdoc"
+ ],
+ "pa": [
+  "https://en.wikipedia.org/wiki/Flag_of_Panama",
+  "https://www.mingob.gob.pa/simbolosdelanacion/wp-content/uploads/sites/24/2022/10/ARTICULO-BANDERA.pdf"
+ ],
+ "py": [
+  "https://en.wikipedia.org/wiki/Flag_of_Paraguay",
+  "https://billiken.lat/interesante/bandera-de-paraguay-toda-la-informacion-y-un-material-descargable/"
+ ],
+ "pe": [
+  "https://en.wikipedia.org/wiki/Flag_of_Peru",
+  "https://elperuano.pe/noticia/248697-de-san-martin-a-odria-la-bandera-peruana-a-traves-de-los-tiempos"
+ ],
+ "kn": [
+  "https://en.wikipedia.org/wiki/Flag_of_Saint_Kitts_and_Nevis"
+ ],
+ "lc": [
+  "https://www.govt.lc/stluciaflag",
+  "https://en.wikipedia.org/wiki/Flag_of_Saint_Lucia"
+ ],
+ "vc": [
+  "https://foreign.gov.vc/foreign/index.php/the-national-flag",
+  "https://en.wikipedia.org/wiki/Flag_of_Saint_Vincent_and_the_Grenadines",
+  "https://www.gov.vc/index.php/media-center/about-svg/28-the-flag"
+ ],
+ "sv": [
+  "https://en.wikipedia.org/wiki/Flag_of_El_Salvador",
+  "https://billiken.lat/interesante/bandera-de-el-salvador-historia-origen-y-significado/"
+ ],
+ "sr": [
+  "https://en.wikipedia.org/wiki/Flag_of_Suriname",
+  "https://flagspot.net/FLAGS/sr.html"
+ ],
+ "tt": [
+  "https://foreign.gov.tt/about/trinidad-tobago/national-symbols/national-flag/",
+  "https://en.wikipedia.org/wiki/Flag_of_Trinidad_and_Tobago"
+ ],
+ "uy": [
+  "https://en.wikipedia.org/wiki/Flag_of_Uruguay",
+  "https://en.wikipedia.org/wiki/Sun_of_May"
+ ],
+ "ve": [
+  "https://en.wikipedia.org/wiki/Flag_of_Venezuela",
+  "https://eldiario.com/2023/08/03/la-octava-estrella-de-la-bandera/"
+ ],
+ "af": [
+  "https://en.wikipedia.org/wiki/Flag_of_Afghanistan",
+  "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/afghanistan/flag",
+  "https://gigazine.net/gsc_news/en/20210912-afghanistan-flag-over-years"
+ ],
+ "sa": [
+  "https://saudipedia.com/fr/le-drapeau-national-saoudien",
+  "https://saudipedia.com/en/why-is-the-saudi-national-flag-not-flown-at-half-mast"
+ ],
+ "am": [
+  "https://en.wikipedia.org/wiki/Flag_of_Armenia",
+  "https://flagspot.net/flags/am.html"
+ ],
+ "az": [
+  "https://en.wikipedia.org/wiki/Flag_of_Azerbaijan",
+  "https://flagspot.net/flags/az.html"
+ ],
+ "bh": [
+  "https://en.wikipedia.org/wiki/Flag_of_Bahrain",
+  "https://crwflags.com/FOTW/flags/bh_hist.html"
+ ],
+ "bd": [
+  "https://en.wikipedia.org/wiki/Flag_of_Bangladesh",
+  "https://flagspot.net/flags/bd.html"
+ ],
+ "bt": [
+  "https://en.wikipedia.org/wiki/Flag_of_Bhutan",
+  "https://crwflags.com/FOTW/flags/bt.html"
+ ],
+ "mm": [
+  "https://en.wikipedia.org/wiki/Flag_of_Myanmar",
+  "https://crwflags.com/FotW/FLAGS/mm.html"
+ ],
+ "bn": [
+  "https://en.wikipedia.org/wiki/Flag_of_Brunei",
+  "https://www.cia.gov/the-world-factbook/countries/brunei/flag"
+ ],
+ "kh": [
+  "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+  "https://www.cia.gov/the-world-factbook/countries/cambodia/flag"
+ ],
+ "cn": [
+  "https://en.wikipedia.org/wiki/Flag_of_China",
+  "https://crwflags.com/fotw/FLAGS/cn.html"
+ ],
+ "kp": [
+  "https://en.wikipedia.org/wiki/Flag_of_North_Korea",
+  "https://www.cia.gov/the-world-factbook/countries/korea-north/flag"
+ ],
+ "kr": [
+  "https://www.mois.go.kr:443/eng/sub/a03/nationalSymbol/screen.do",
+  "https://en.wikipedia.org/wiki/Flag_of_South_Korea"
+ ],
+ "ae": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_United_Arab_Emirates",
+  "https://gulfnews.com/entertainment/arts-culture/colours-of-uae-national-flag-symbolise-arabian-unity-1.543607"
+ ],
+ "ge": [
+  "https://en.wikipedia.org/wiki/Flag_of_Georgia_(country)",
+  "https://en.wikipedia.org/wiki/Bolnisi_cross"
+ ],
+ "in": [
+  "https://en.wikipedia.org/wiki/Flag_of_India",
+  "https://services.bis.gov.in/php/BIS_2.0/BISBlog/?p=331"
+ ],
+ "id": [
+  "https://en.wikipedia.org/wiki/Flag_of_Indonesia",
+  "https://lepetitjournal.com/jakarta/comprendre-indonesie/origine-symbole-drapeau-indonesien-307319"
+ ],
+ "iq": [
+  "https://en.wikipedia.org/wiki/Flag_of_Iraq",
+  "https://crwflags.com/fotw/flags/iq.html"
+ ],
+ "ir": [
+  "https://en.wikipedia.org/wiki/Flag_of_Iran",
+  "https://crwflags.com/fotw/Flags/ir.html"
+ ],
+ "il": [
+  "https://en.wikipedia.org/wiki/Flag_of_Israel",
+  "https://www.jewishvirtuallibrary.org/the-israeli-flag"
+ ],
+ "jp": [
+  "https://www.nippon.com/en/japan-topics/g02615/",
+  "https://en.wikipedia.org/wiki/Flag_of_Japan"
+ ],
+ "jo": [
+  "https://en.wikipedia.org/wiki/Flag_of_Jordan",
+  "https://kingabdullah.jo/en/hashemites/the-flag-of-the-hashemite-kingdom-of-jordan-1"
+ ],
+ "kz": [
+  "https://akorda.kz/en/state_symbols/kazakhstan_flag",
+  "https://en.wikipedia.org/wiki/Flag_of_Kazakhstan"
+ ],
+ "kg": [
+  "https://en.wikipedia.org/wiki/Flag_of_Kyrgyzstan",
+  "https://www.rferl.org/a/kyrgyzstan-flag-japarov-signing/32743595.html"
+ ],
+ "kw": [
+  "https://en.wikipedia.org/wiki/Flag_of_Kuwait",
+  "https://kuwait-embassy.or.jp/E_outline_06.html"
+ ],
+ "la": [
+  "https://en.wikipedia.org/wiki/Flag_of_Laos",
+  "https://www.cia.gov/the-world-factbook/countries/laos/flag"
+ ],
+ "lb": [
+  "https://en.wikipedia.org/wiki/Flag_of_Lebanon",
+  "https://crwflags.com/fotw/flags/lb.html"
+ ],
+ "my": [
+  "https://en.wikipedia.org/wiki/Flag_of_Malaysia",
+  "https://www.cia.gov/the-world-factbook/countries/malaysia/flag"
+ ],
+ "mv": [
+  "https://www.cia.gov/the-world-factbook/countries/maldives/flag",
+  "https://en.wikipedia.org/wiki/Flag_of_the_Maldives"
+ ],
+ "mn": [
+  "https://en.wikipedia.org/wiki/Flag_of_Mongolia",
+  "https://en.wikipedia.org/wiki/Soyombo_symbol"
+ ],
+ "np": [
+  "https://en.wikipedia.org/wiki/Flag_of_Nepal",
+  "https://crwflags.com/fotw/flags/np.html"
+ ],
+ "om": [
+  "https://en.wikipedia.org/wiki/Flag_of_Oman",
+  "https://crwflags.com/fotw/flags/om.html"
+ ],
+ "uz": [
+  "https://en.wikipedia.org/wiki/Flag_of_Uzbekistan",
+  "https://crwflags.com/fotw/flags/uz.html"
+ ],
+ "pk": [
+  "https://dawn.com/news/651351/facts-about-the-pakistan-flag",
+  "https://en.wikipedia.org/wiki/Flag_of_Pakistan"
+ ],
+ "ps": [
+  "https://en.wikipedia.org/wiki/Flag_of_Palestine",
+  "https://www.herodote.net/almanach-ID-3688.php"
+ ],
+ "ph": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_Philippines",
+  "https://crwflags.com/fotw/flags/ph.html"
+ ],
+ "qa": [
+  "https://en.wikipedia.org/wiki/Flag_of_Qatar",
+  "https://crwflags.com/fotw/FLAGS/qa.html"
+ ],
+ "sg": [
+  "https://nhb.gov.sg/what-we-do/our-work/community-engagement/education/resources/national-symbols/national-flag",
+  "https://en.wikipedia.org/wiki/Flag_of_Singapore"
+ ],
+ "lk": [
+  "https://en.wikipedia.org/wiki/Flag_of_Sri_Lanka",
+  "https://www.cia.gov/the-world-factbook/countries/sri-lanka/flag"
+ ],
+ "sy": [
+  "https://en.wikipedia.org/wiki/Flag_of_Syria",
+  "https://en.majalla.com/node/323424/documents-memoirs/history-syrias-not-so-new-flag"
+ ],
+ "tj": [
+  "https://en.wikipedia.org/wiki/Flag_of_Tajikistan",
+  "https://iranicaonline.org/articles/flags-iii"
+ ],
+ "tw": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_Republic_of_China",
+  "https://english.president.gov.tw/page/96"
+ ],
+ "th": [
+  "https://en.wikipedia.org/wiki/Flag_of_Thailand",
+  "https://lepetitjournal.com/bangkok/la-thailande-fete-le-centenaire-de-son-drapeau-157960"
+ ],
+ "tl": [
+  "https://en.wikipedia.org/wiki/Flag_of_Timor-Leste",
+  "https://crwflags.com/fotw/Flags/tl.html"
+ ],
+ "tm": [
+  "https://en.wikipedia.org/wiki/Flag_of_Turkmenistan",
+  "https://crwflags.com/fotw/flags/tm.html"
+ ],
+ "tr": [
+  "https://en.wikipedia.org/wiki/Flag_of_Turkey",
+  "https://fotw.info/flags/tr.html"
+ ],
+ "vn": [
+  "https://en.wikipedia.org/wiki/Flag_of_Vietnam"
+ ],
+ "ye": [
+  "https://en.wikipedia.org/wiki/Flag_of_Yemen"
+ ],
+ "al": [
+  "https://en.wikipedia.org/wiki/Flag_of_Albania"
+ ],
+ "de": [
+  "https://www.bundestag.de/en/parliament/symbols/flag",
+  "https://webarchiv.bundestag.de/archive/2007/0525/htdocs_f/connaissance/symbols/index.html"
+ ],
+ "ad": [
+  "https://en.wikipedia.org/wiki/Flag_of_Andorra",
+  "https://en.wikipedia.org/wiki/Coat_of_arms_of_Andorra"
+ ],
+ "at": [
+  "https://en.wikipedia.org/wiki/Flag_of_Austria"
+ ],
+ "be": [
+  "https://en.wikipedia.org/wiki/Flag_of_Belgium",
+  "https://crwflags.com/fotw/FLAGS/be.html"
+ ],
+ "by": [
+  "https://en.wikipedia.org/wiki/Flag_of_Belarus",
+  "https://www.flaginstitute.org/wp/flag-facts/flag-of-belarus/"
+ ],
+ "ba": [
+  "https://en.wikipedia.org/wiki/Flag_of_Bosnia_and_Herzegovina",
+  "https://crwflags.com/fotw/flags/ba.html"
+ ],
+ "bg": [
+  "https://en.wikipedia.org/wiki/Flag_of_Bulgaria"
+ ],
+ "cy": [
+  "https://en.wikipedia.org/wiki/Flag_of_Cyprus",
+  "https://en.wikipedia.org/wiki/%C4%B0smet_G%C3%BCney"
+ ],
+ "hr": [
+  "https://en.wikipedia.org/wiki/Flag_of_Croatia",
+  "https://www.cia.gov/the-world-factbook/about/archives/2022/countries/croatia/flag"
+ ],
+ "dk": [
+  "https://en.wikipedia.org/wiki/Dannebrog",
+  "https://lex.dk/Dannebrog"
+ ],
+ "es": [
+  "https://en.wikipedia.org/wiki/Flag_of_Spain"
+ ],
+ "ee": [
+  "https://en.wikipedia.org/wiki/National_symbols_of_Estonia",
+  "https://www.cia.gov/the-world-factbook/countries/estonia/flag"
+ ],
+ "fi": [
+  "https://stm.fi/en/web/intermin/flag-and-arms/about-the-flag/history-of-the-flag",
+  "https://finland.fi/facts-stats-and-info/the-finnish-flag"
+ ],
+ "fr": [],
+ "gr": [
+  "https://en.wikipedia.org/wiki/Flag_of_Greece",
+  "https://www.mfa.gr/uk/en/about-greece/government-and-politics/state-symbols/"
+ ],
+ "hu": [
+  "https://en.wikipedia.org/wiki/Flag_of_Hungary",
+  "https://constituteproject.org/constitution/Hungary_2013"
+ ],
+ "ie": [
+  "https://en.wikipedia.org/wiki/Flag_of_Ireland",
+  "https://www.gov.ie/en/publication/adc448-the-national-flag"
+ ],
+ "is": [
+  "https://government.is/topics/governance-and-national-symbols/icelandic-national-flag/history",
+  "https://en.wikipedia.org/wiki/Flag_of_Iceland"
+ ],
+ "it": [
+  "https://en.wikipedia.org/wiki/Flag_of_Italy",
+  "https://www.quirinale.it/elementi/300079"
+ ],
+ "xk": [
+  "https://en.wikipedia.org/wiki/Flag_of_Kosovo"
+ ],
+ "lv": [
+  "https://en.wikipedia.org/wiki/Flag_of_Latvia",
+  "https://president.lv/en/national-symbols"
+ ],
+ "li": [
+  "https://en.wikipedia.org/wiki/Flag_of_Liechtenstein",
+  "https://www.flaginstitute.org/wp/flag-facts/flag-of-liechtenstein/"
+ ],
+ "lt": [
+  "https://en.wikipedia.org/wiki/Flag_of_Lithuania",
+  "https://www.fotw.info/flags/lt.html"
+ ],
+ "lu": [
+  "https://crwflags.com/fotw/flags/lu.html",
+  "https://en.wikipedia.org/wiki/Roude_L%C3%A9iw"
+ ],
+ "mk": [
+  "https://en.wikipedia.org/wiki/Flag_of_North_Macedonia"
+ ],
+ "mt": [
+  "https://en.wikipedia.org/wiki/Flag_of_Malta",
+  "https://www.cia.gov/the-world-factbook/countries/malta/flag"
+ ],
+ "md": [
+  "https://en.wikipedia.org/wiki/Flag_of_Moldova",
+  "https://en.wikipedia.org/wiki/Coat_of_arms_of_Moldova"
+ ],
+ "mc": [
+  "https://en.wikipedia.org/wiki/Flag_of_Monaco"
+ ],
+ "me": [
+  "https://en.wikipedia.org/wiki/Flag_of_Montenegro"
+ ],
+ "no": [
+  "https://www.stortinget.no/en/In-English/About-the-Storting/News-archive/Front-page-news/2020-2021/the-bicentenary-of-the-norwegian-flag/",
+  "https://www.lifeinnorway.net/norway-flag/"
+ ],
+ "nl": [
+  "https://www.royal-house.nl/topics/flags/flag-of-the-netherlands",
+  "https://crwflags.com/FotW/flags/nl.html"
+ ],
+ "pl": [
+  "https://lepetitjournal.com/varsovie/comprendre-pologne/le-drapeau-polonais-quelle-est-son-histoire-58771",
+  "https://www.wikipedia.org/wiki/Polish_flag"
+ ],
+ "pt": [
+  "https://en.wikipedia.org/wiki/Flag_of_Portugal",
+  "https://fr.vikidia.org/wiki/Drapeau_du_Portugal"
+ ],
+ "ro": [
+  "https://en.wikipedia.org/wiki/Flag_of_Romania",
+  "https://www.afrik.com/tchad-ou-roumanie"
+ ],
+ "gb": [
+  "https://www.royal.uk/union-jack",
+  "https://crwflags.com/fotw/FLAGS/gb.html"
+ ],
+ "ru": [
+  "https://crwflags.com/FoTW/FLAGS/ru.html",
+  "https://flagspot.net/FLAGS/ru.html"
+ ],
+ "sm": [
+  "https://en.wikipedia.org/wiki/Flag_of_San_Marino",
+  "https://www.cia.gov/the-world-factbook/countries/san-marino/flag"
+ ],
+ "rs": [
+  "https://en.wikipedia.org/wiki/Flag_of_Serbia",
+  "https://en.wikipedia.org/wiki/Coat_of_arms_of_Serbia"
+ ],
+ "sk": [
+  "https://en.wikipedia.org/wiki/Coat_of_arms_of_Slovakia",
+  "https://institutdelors.eu/wp-content/uploads/2018/01/flag-anthem-slovakia.pdf"
+ ],
+ "si": [
+  "https://en.wikipedia.org/wiki/Flag_of_Slovenia",
+  "https://en.wikipedia.org/wiki/Coat_of_arms_of_Slovenia",
+  "https://www.gov.si/en/news/2022-04-07-slovenian-flag-day/"
+ ],
+ "se": [
+  "https://en.wikipedia.org/wiki/Flag_of_Sweden",
+  "https://lex.dk/Sveriges_nationalflag"
+ ],
+ "ch": [
+  "https://hls-dhs-dss.ch/fr/articles/010104",
+  "https://www.dfae.admin.ch/content/dam/countries/countries-content/canada/fr/Drapeau-Suisse_FR.pdf"
+ ],
+ "cz": [
+  "https://fiav.org/wp-content/uploads/2021/11/ICV8-Brozek.pdf",
+  "https://mzv.gov.cz/algiers/fr/informations_sur_la_republique_tch_que/symboles_nationaux.html"
+ ],
+ "ua": [
+  "https://en.wikipedia.org/wiki/Flag_of_Ukraine",
+  "https://mezha.net/eng/bukvy/ukraine-officially-adopts-blue-and-yellow-flag-as-national-symbol/"
+ ],
+ "va": [
+  "https://www.vatican.va/roman_curia/secretariat_state/documents/insigne/sp_ss_scv_stemma-bandiera-sigillo_fr.html",
+  "https://www.flaginstitute.org/wp/2015/03/flag-of-the-vatican-city/"
+ ],
+ "au": [
+  "https://www.naa.gov.au/help-your-research/fact-sheets/australian-flag",
+  "https://www.nma.gov.au/defining-moments/resources/australian-flag-defined"
+ ],
+ "fj": [
+  "https://en.wikipedia.org/wiki/Flag_of_Fiji",
+  "https://www.worldatlas.com/flags/fiji"
+ ],
+ "ki": [
+  "https://en.wikipedia.org/wiki/Flag_of_Kiribati",
+  "https://www.cia.gov/the-world-factbook/countries/kiribati/flag"
+ ],
+ "mh": [
+  "https://www.cia.gov/the-world-factbook/about/archives/2023/countries/marshall-islands/flag",
+  "https://en.wikipedia.org/wiki/Flag_of_the_Marshall_Islands"
+ ],
+ "fm": [
+  "https://en.wikipedia.org/wiki/Flag_of_the_Federated_States_of_Micronesia",
+  "https://www.cia.gov/the-world-factbook/about/archives/2021/countries/micronesia-federated-states-of/flag"
+ ],
+ "nr": [
+  "https://en.wikipedia.org/wiki/Flag_of_Nauru",
+  "https://www.cia.gov/the-world-factbook/countries/nauru/flag"
+ ],
+ "nz": [
+  "https://nzhistory.govt.nz/politics/flags-of-new-zealand",
+  "https://nzhistory.govt.nz/page/flag-referenda"
+ ],
+ "pw": [
+  "https://en.wikipedia.org/wiki/Flag_of_Palau",
+  "https://www.cia.gov/the-world-factbook/countries/palau/flag"
+ ],
+ "pg": [
+  "https://en.wikipedia.org/wiki/Flag_of_Papua_New_Guinea",
+  "https://crwflags.com/fotw/Flags/pg.html"
+ ],
+ "sb": [
+  "https://en.wikipedia.org/wiki/Flag_of_Solomon_Islands",
+  "https://crwflags.com/FOTW/FLAGS/sb.html"
+ ],
+ "ws": [
+  "https://en.wikipedia.org/wiki/Flag_of_Samoa",
+  "https://www.mfat.gov.ws/wp-content/uploads/2013/10/Flag-of-Samoa.pdf"
+ ],
+ "to": [
+  "https://en.wikipedia.org/wiki/Flag_of_Tonga",
+  "https://flagspot.net/flags/to.html"
+ ],
+ "tv": [
+  "https://en.wikipedia.org/wiki/Flag_of_Tuvalu",
+  "https://www.fotw.info/flags/tv.html"
+ ],
+ "vu": [
+  "https://en.wikipedia.org/wiki/Flag_of_Vanuatu",
+  "https://www.cia.gov/the-world-factbook/countries/vanuatu/flag"
+ ]
+}

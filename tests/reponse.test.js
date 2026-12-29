@@ -41,3 +41,8 @@ test("validation automatique", () => {
   assert.ok(evident("France", "fr")); assert.ok(evident("nigeria", "ng"));
   assert.ok(!evident("niger", "ne")); assert.ok(!evident("guinée", "gn")); assert.ok(!evident("congo", "cg"));
 });
+test("chaque pays a une fiche complète", () => {
+  for (const c of TOUS) { const f = FICHES[c]; assert.ok(f, c);
+    assert.ok(f.resume && f.anecdote && f.origine.length && f.reperes.length && f.couleurs.length > 1, c);
+    for (const x of f.couleurs) assert.match(x.teinte, /^#[0-9a-f]{6}$/, c); }
+});
