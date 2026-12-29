@@ -120,33 +120,34 @@ input[type=range]::-moz-range-thumb { width: 42px; height: 28px; border: 0; bord
 /* Partie */
 body.jeu { overflow: hidden; position: fixed; inset: 0 }
 body.jeu #nav { display: none }
-.partie { --bas: env(safe-area-inset-bottom); position: fixed; left: 0; right: 0; top: var(--haut, 0px); height: var(--h, 100dvh); display: flex; flex-direction: column; gap: 10px; overflow: clip; padding: calc(8px + env(safe-area-inset-top)) 12px calc(10px + var(--bas)) }
+.partie { --bas: env(safe-area-inset-bottom); position: fixed; left: 0; right: 0; top: var(--haut, 0px); height: var(--h, 100dvh); display: flex; flex-direction: column; gap: 10px; padding: calc(8px + env(safe-area-inset-top)) 12px calc(10px + var(--bas)) }
 .clavier .partie { --bas: 0px }
-.halo { position: absolute; inset: -20%; width: 140%; height: 140%; max-width: none; object-fit: cover; filter: blur(60px) saturate(1.3); opacity: .55 }
-.barre { position: relative; display: flex; align-items: center; gap: 12px; width: min(600px, 100%); margin: 0 auto; flex: none; border-radius: 99px; padding: 4px 20px 4px 4px; font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums }
+.barre { display: flex; align-items: center; gap: 14px; width: min(600px, 100%); margin: 0 auto; flex: none; padding-right: 8px; font-weight: 600; font-size: 15px; font-variant-numeric: tabular-nums }
 .avance { flex: 1; height: 6px; border-radius: 9px; background: light-dark(#3c3c4333, #ebebf540); overflow: clip }
 .avance i { display: block; height: 100%; background: var(--encre); border-radius: 9px; transition: width .3s }
-.scene { position: relative; flex: 1; min-height: 0; display: flex; align-items: center; justify-content: center; padding: 6px 4px }
-.scene img { width: min(600px, 100%); height: 100%; object-fit: contain; filter: drop-shadow(0 10px 22px #00000059) }
+.scene { position: relative; flex: 1; min-height: 0; width: min(600px, 100%); margin: 0 auto }
+.scene div { position: absolute; inset: 8px 4px; display: grid; place-items: center }
+.scene img { grid-area: 1/1; max-width: 100%; max-height: 100%; border-radius: 18px; filter: drop-shadow(0 0 .5px var(--contour)) }
+.scene .lueur { filter: blur(30px) saturate(1.4); opacity: .4; scale: .97 }
+.libre img { border-radius: 0 }
 .message { align-self: center; flex: none; padding: 7px 18px; border-radius: 99px; text-align: center; font-size: 15px; line-height: 20px; font-weight: 600; background: var(--verre-plein) }
 .message:empty { visibility: hidden; padding-block: 17px }
 /* Clavier ouvert : le message passe par-dessus la scène pour laisser la place au drapeau. */
 .clavier .message { position: absolute; bottom: 78px }
 .message.oui { color: var(--vert) } .message.non { color: var(--rouge) }
-.pupitre { width: min(600px, 100%); margin: 0 auto; flex: none; display: flex; align-items: center; gap: 6px; padding: 6px; border-radius: 99px }
-.pupitre button { min-height: 46px; padding: 0 16px; font-size: 16px }
-.pupitre .rond { width: 46px; padding: 0 }
-.pupitre input { flex: 1; font: inherit; font-size: 19px; font-weight: 600; text-align: center; height: 46px; padding: 0 12px; border: 0; border-radius: 99px; background: light-dark(#ffffffd9, #00000073); color: var(--encre); outline: 0; -webkit-appearance: none }
-.pupitre input:focus { box-shadow: 0 0 0 2px var(--bleu) }
-.pupitre input::placeholder { color: var(--gris); font-weight: 400; font-size: 17px }
+.pupitre { box-shadow: inset 0 0 0 1px var(--trait); width: min(600px, 100%); margin: 0 auto; flex: none; display: flex; align-items: center; padding: 5px; border-radius: 99px }
+.pupitre button { min-height: 46px; padding: 0 20px; font-size: 16px }
+.pupitre input { flex: 1; font: inherit; font-size: 20px; font-weight: 600; height: 46px; padding: 0 12px 0 20px; border: 0; background: none; color: var(--encre); outline: 0; -webkit-appearance: none; appearance: none }
+.pupitre input::-webkit-search-cancel-button { display: none }
+.pupitre input::placeholder { color: var(--gris); font-weight: 400 }
 .secoue { animation: secoue .35s }
 @keyframes secoue { 25% { translate: -8px } 50% { translate: 7px } 75% { translate: -4px } }
 
 .question { position: relative; text-align: center; padding: 18px 8px 10px; flex: none }
 .question h1 { font-size: clamp(30px, 9vw, 42px); overflow-wrap: anywhere }
 .quatre { position: relative; flex: 1; min-height: 0; width: min(600px, 100%); margin: 0 auto; display: grid; grid-template: repeat(2, minmax(0, 200px)) / 1fr 1fr; align-content: center; gap: 12px }
-.quatre button { padding: 14px; min-height: 0; border-radius: 28px; background: var(--verre); box-shadow: inset 0 0 0 1.5px var(--eclat), 0 6px 20px #00000024; overflow: clip; transition: opacity .2s, scale .15s }
-.quatre img { width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 0 1px var(--contour)) drop-shadow(0 4px 10px #00000038) }
+.quatre button { padding: 14px; min-height: 0; border-radius: 28px; background: var(--carte); display: grid; place-items: center; grid-template: minmax(0, 1fr) / minmax(0, 1fr); overflow: clip; transition: opacity .2s, scale .15s }
+.quatre img { max-width: 100%; max-height: 100%; border-radius: 9px; filter: drop-shadow(0 0 1px var(--contour)) drop-shadow(0 4px 10px #00000038) }
 .quatre.fini button { opacity: .4 }
 .quatre.fini .bon { opacity: 1; box-shadow: inset 0 0 0 5px var(--vert) }
 .quatre.fini .faux { opacity: 1; box-shadow: inset 0 0 0 5px var(--rouge) }
@@ -159,7 +160,7 @@ body.jeu #nav { display: none }
 .liste a { display: flex; align-items: center; gap: 16px; padding: 10px 0; min-height: 64px; border-bottom: 1px solid var(--trait); font-weight: 600 }
 .liste a > span:nth-child(2) { flex: 1; overflow-wrap: anywhere }
 .vignette { width: 60px; height: 40px; flex: none; display: grid; place-items: center }
-.vignette img { max-height: 40px; max-width: 60px; filter: drop-shadow(0 0 1px var(--contour)) }
+.vignette img { max-height: 40px; max-width: 60px; border-radius: 5px; filter: drop-shadow(0 0 1px var(--contour)) }
 .badge { display: inline-flex; align-items: center; gap: 6px; font-size: 14px; font-weight: 600; white-space: nowrap }
 .badge svg { width: 15px; height: 15px; fill: currentColor }
 .badge.non { color: var(--rouge) } .badge.oui { color: var(--vert) }
@@ -184,7 +185,7 @@ dialog::backdrop { background: #00000052 }
 #fiche { box-shadow: 0 12px 40px #0000004d, inset 0 0 0 1px var(--eclat) }
 #fiche[open] { display: grid; gap: 24px; align-content: start }
 #fiche header { display: flex; gap: 8px; align-items: start } #fiche header div { flex: 1 }
-#fiche .grand { width: 100%; max-height: 300px; object-fit: contain; filter: drop-shadow(0 6px 18px #00000047) }
+#fiche .grand { justify-self: center; max-height: 300px; border-radius: 16px; filter: drop-shadow(0 6px 18px #00000047) }
 #fiche h3 { font-size: 19px; letter-spacing: -.01em; margin-bottom: 10px }
 #fiche p + p { margin-top: 10px }
 .intro { font-size: 20px; line-height: 1.35; font-weight: 600; letter-spacing: -.01em }

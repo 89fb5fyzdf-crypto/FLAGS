@@ -3,8 +3,8 @@ const test = require("node:test"), assert = require("node:assert"), fs = require
 const lire = (f) => fs.readFileSync(path.join(__dirname, "..", f), "utf8");
 const ctx = vm.createContext({});
 vm.runInContext(lire("data/pays.js") + lire("data/fiches.js") + lire("reponse.js") +
-  ";this.x={PAYS,TOUS,CONTINENTS,SOSIES,DIFFICILES,FICHES,FORMES,verifier,evident}", ctx);
-const { PAYS, TOUS, CONTINENTS, SOSIES, DIFFICILES, FICHES, FORMES, verifier, evident } = ctx.x;
+  ";this.x={PAYS,TOUS,CONTINENTS,SOSIES,DIFFICILES,FICHES,FORMES,verifier,evident,complet}", ctx);
+const { PAYS, TOUS, CONTINENTS, SOSIES, DIFFICILES, FICHES, FORMES, verifier, evident, complet } = ctx.x;
 
 test("197 pays, chacun avec son drapeau", () => {
   assert.equal(TOUS.length, 197);
@@ -45,4 +45,8 @@ test("chaque pays a une fiche complète", () => {
   for (const c of TOUS) { const f = FICHES[c]; assert.ok(f, c);
     assert.ok(f.resume && f.anecdote && f.origine.length && f.reperes.length && f.couleurs.length > 1, c);
     for (const x of f.couleurs) assert.match(x.teinte, /^#[0-9a-f]{6}$/, c); }
+});
+test("validation après une pause", () => {
+  for (const [r, c] of [["khirgistan", "kg"], ["niger", "ne"], ["philipines", "ph"], ["republique tcheque", "cz"], ["franse", "fr"]]) assert.ok(complet(r, c), r);
+  for (const [r, c] of [["fran", "fr"], ["rep", "cz"], ["niger", "ng"], ["autri", "at"], ["", "fr"]]) assert.ok(!complet(r, c), r);
 });

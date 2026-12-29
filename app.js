@@ -10,7 +10,6 @@ const drapeaux = (n) => `${n} drapeau${n > 1 ? "x" : ""}`;
 
 const ICONES = {
   fermer: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>',
-  valider: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M5.500 11.500L12 5l6.500 6.500"/></svg>',
   fanion: '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.500 1a.8.8 0 01.8.8V2h9.900l-2.400 3.500L13.200 9H3.300v6H1.700V1.800a.8.8 0 01.8-.8z"/></svg>',
 };
 
@@ -134,25 +133,26 @@ const liste = (codes, fin = () => "", classe = () => "") => `<ul class="liste">$
   <a href="#fiche-${c}"><span class="vignette">${img(c)}</span><span>${PAYS[c].nom}</span>${fin(c)}</a></li>`).join("")}</ul>`;
 
 /* ---------- Partie ---------- */
-let bloque = false, minuteur;
+let bloque = false, minuteur, pauseFrappe;
 
 function vuePartie() {
   const p = etat.partie;
   if (!p) return aller(etat.bilan ? "resultats" : "quiz");
   document.body.classList.add("jeu");
-  const barre = `<div class="barre verre"><button class="rond" data-action="pause" aria-label="Mettre en pause">${ICONES.fermer}</button>
-      <span>${p.titre}</span><div class="avance"><i></i></div><span id="compte"></span></div>`;
+  const barre = `<div class="barre" aria-label="Quiz ${p.titre}"><button class="rond" data-action="pause" aria-label="Mettre en pause">${ICONES.fermer}</button>
+      <div class="avance"><i></i></div><span id="compte"></span></div>`;
   if (p.choix) {
-    vue.innerHTML = `<div class="partie choisir"><img class="halo" alt="">${barre}
+    vue.innerHTML = `<div class="partie choisir">${barre}
       <div class="question"><p>Quel est le drapeau de ce pays ?</p><h1 id="pays"></h1></div>
       <div class="quatre"></div><p class="message verre" role="status"></p></div>`;
   } else {
-    vue.innerHTML = `<div class="partie"><img class="halo" alt="">${barre}
-      <div class="scene"><img id="drapeau" alt="Drapeau à deviner"></div>
+    // Ni « nom » ni « pays » dans ce champ, et type « search » : sinon l'iPhone le prend
+    // pour une fiche de contact et propose de la préremplir.
+    vue.innerHTML = `<div class="partie">${barre}
+      <div class="scene"><div><img class="lueur" alt=""><img id="drapeau" alt="Drapeau à deviner"></div></div>
       <p class="message verre" role="status"></p>
-      <form class="pupitre verre"><button type="button" data-action="passer">Passer</button>
-        <input id="reponse" type="text" placeholder="Nom du pays" aria-label="Nom du pays" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
-        <button class="plein rond" aria-label="Valider">${ICONES.valider}</button></form></div>`;
+      <form class="pupitre verre" autocomplete="off"><input id="reponse" name="q" type="search" placeholder="Ta réponse" aria-label="Ta réponse" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">
+        <button type="button" data-action="passer">Passer</button></form></div>`;
     $("form").addEventListener("submit", (e) => { e.preventDefault(); valider(); });
     $("#reponse").addEventListener("input", saisi);
   }
@@ -174,20 +174,23 @@ function montrer() {
   $(".avance i").style.width = `${(p.i / p.liste.length) * 100}%`;
   dire("");
   if (p.choix) {
-    // Fond tiré du continent, jamais du drapeau à trouver.
-    $(".halo").src = image(EVENTAILS[PAYS[c].continent].split(" ")[0]);
     $("#pays").textContent = PAYS[c].nom;
     $(".quatre").innerHTML = p.choix[p.i].map((x, n) => `<button data-choix="${x}" aria-label="Choix ${n + 1}">${img(x)}</button>`).join("");
     return;
   }
-  $("#drapeau").src = $(".halo").src = image(c);
+  $("#drapeau").src = $(".lueur").src = image(c);
+  $(".scene").classList.toggle("libre", c === "np");  // le Népal n'est pas rectangulaire
   $("#reponse").value = ""; $("#reponse").focus({ preventScroll: true });
   if (p.liste[p.i + 1]) new Image().src = image(p.liste[p.i + 1]);
 }
 function saisi() {
   if (bloque) return;
   const p = etat.partie; dire("");
-  if (evident($("#reponse").value, p.liste[p.i])) trouve();
+  const c = p.liste[p.i], texte = $("#reponse").value;
+  clearTimeout(pauseFrappe);
+  if (evident(texte, c)) return trouve();
+  // Faute de frappe, ou nom qui en commence un autre (Niger) : on attend la fin de la saisie.
+  if (complet(texte, c)) pauseFrappe = setTimeout(() => { if (!bloque && etat.partie === p && p.liste[p.i] === c && $("#reponse")) trouve(); }, 800);
 }
 function valider() {
   if (bloque) return;
@@ -228,6 +231,7 @@ function choisir(bouton) {
 }
 // La progression est enregistrée tout de suite ; seul l'affichage attend.
 function suivant(delai) {
+  clearTimeout(pauseFrappe);
   const p = etat.partie; bloque = true; p.i++;
   const fini = p.i >= p.liste.length;
   if (fini) cloturer();
@@ -312,7 +316,7 @@ function afficher() {
   ({ drapeaux: vueDrapeaux, partie: vuePartie, resultats: vueResultats, "a-revoir": vueRates }[base] || vueQuiz)();
   marquer(); scrollTo({ top: 0, behavior: "instant" });
 }
-function quitterJeu() { clearTimeout(minuteur); document.body.classList.remove("jeu", "clavier"); if (pause.open) pause.close(); }
+function quitterJeu() { clearTimeout(minuteur); clearTimeout(pauseFrappe); document.body.classList.remove("jeu", "clavier"); if (pause.open) pause.close(); }
 function marquer() {
   const cat = page.startsWith("drapeaux");
   document.querySelectorAll("#nav a").forEach((a) => {
@@ -337,7 +341,7 @@ const ACTIONS = {
     etat.rates = {}; garder(); vueRates();
   },
 };
-// Appuyer sur Passer ou Valider ne referme pas le clavier du téléphone.
+// Appuyer sur Passer ne referme pas le clavier du téléphone.
 document.addEventListener("pointerdown", (e) => { if (e.target.closest(".pupitre button")) e.preventDefault(); });
 document.addEventListener("mousedown", (e) => { if (e.target.closest(".pupitre button")) e.preventDefault(); });
 document.addEventListener("click", (e) => {

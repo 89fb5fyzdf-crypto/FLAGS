@@ -63,3 +63,10 @@ function evident(texte, code) {
   return FORMES[code].includes(r) &&
     !TOUS.some((c) => c !== code && FORMES[c].some((f) => f.startsWith(r)));
 }
+
+// Réponse acceptable et tapée jusqu'au bout, à une lettre près.
+function complet(texte, code) {
+  const r = normaliser(texte);
+  return verifier(texte, code).juste && FORMES[code].some((f) =>
+    r.length >= f.length - 1 && Math.abs(r.length - f.length) <= tolerance(f.length) && distance(r, f) <= tolerance(f.length));
+}
